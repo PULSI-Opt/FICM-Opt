@@ -34,9 +34,7 @@ using CUDA, MadNLPGPU, CUDSS
 
 # ==== User-specified variables ====
 
-config = "CONFIG3"  # This is the config file OpenCCM used to develop the FICM and included in the saved files.
-# change to "CONFIG1" if using PFR-CM
-
+config = "CONFIG"   # This is the config file OpenCCM used to develop the FICM and included in the saved files.
 model = "cstr"      # change to "pfr" if using PFR-CM
 CPU_flag = true     # change to "false" if running on GPU
 
