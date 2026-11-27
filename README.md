@@ -8,6 +8,7 @@ of flow systems with an embedded flow-informed compartmental model (FICM).
 
 - `src/`: Model Development -- develop an FICM and save the compartment network
 - `case_studies/`: Optimization scripts -- embed the saved compartment network into an optimization problem and solve
+- `postprocessing/`: script to map the optimal compartmental solution back onto the system's continuous domain
 
 ## Requirements
 
