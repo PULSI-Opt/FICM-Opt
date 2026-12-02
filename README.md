@@ -12,13 +12,19 @@ of flow systems with an embedded flow-informed compartmental model (FICM).
 
 ## Requirements
 
-- InfiniteOpt.jl v0.6.4
-- InfiniteExaModels.jl v0.1.4
-- NLPModelsIpopt.jl v0.11.3
-- MadNLPGPU.jl v0.10.3 (optional - if running the optimization on GPU)
+### Software
+- Julia: v"1.12.5" (for optimization)
+- Python: v"3.13.0" (for FICM development and solution mapping)
+- OpenFOAM: v2512 (for obtaining steady-state flow field)
+- OpenCCM: v"1.0.0" (used to set up compartmentalization and solution mapping codes provided here)
+
+### Julia Packages Used
+- InfiniteOpt v0.6.4
+- InfiniteExaModels v0.1.4
+- NLPModelsIpopt v0.11.3
+- MadNLPGPU v0.10.3 (optional - if running the optimization on GPU)
 - CUDA v6.4.2 (optional - if running the optimization on GPU)
 - CUDSS v0.8.1 (optional - if running the optimization on GPU)
-- OpenCCM v1.0.0.
 - NPZ v0.4.3
 - JSON3 v1.14.4
 - HDF5 v0.17.4
