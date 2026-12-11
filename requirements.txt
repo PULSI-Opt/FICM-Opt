@@ -26,8 +26,7 @@ networkx==3.6.1
 ngsolve==6.2.2603
 numba==0.65.0
 numpy==2.4.4
-# Editable install with no version control (openccm==1.0)
--e /Users/shayen/WorkDir/NewPythonNewCCM
+# (openccm==1.0) an updated version that was not formally released as a new verison
 opencmp==1.0.2
 packaging==26.1
 pandas==3.0.3
