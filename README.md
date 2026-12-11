@@ -18,6 +18,8 @@ of flow systems with an embedded flow-informed compartmental model (FICM).
 - OpenFOAM: v2512 (for obtaining steady-state flow field)
 - OpenCCM: v"1.0.0" (used to set up compartmentalization and solution mapping codes provided here)
 
+Note that OpenCCM was installed from source using an updated revision of the code that has not yet been formally released. Although the package reports version 1.0, the version available on PyPI does not include these updates.
+
 ### Julia Packages Used
 - InfiniteOpt v0.6.4
 - InfiniteExaModels v0.1.4
